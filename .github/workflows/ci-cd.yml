@@ -53,5 +53,5 @@ jobs:
           npm ci
           npm run build
           pm2 reload my-api || pm2 start dist/server.js --name my-api
-          curl --fail --retry 5 --retry-delay 2 --retry-connrefused http://localhost:3000/health
+          curl --fail --retry 5 --retry-delay 2 --retry-connrefused http://localhost:5555/health
           EOF
