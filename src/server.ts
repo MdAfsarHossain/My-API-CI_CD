@@ -7,7 +7,7 @@ app.get("/", (_req, res) => {
   res.status(200).json({
     success: true,
     status: 200,
-    message: "Hello World",
+    message: "My API CI/CD",
     timestamp: new Date().toISOString(),
   });
 });
