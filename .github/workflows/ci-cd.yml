@@ -47,7 +47,7 @@ jobs:
         run: |
           ssh "$TARGET" "bash -s -- $GITHUB_SHA" <<'EOF'
           set -e
-          cd ~/my-api
+          cd /var/www/My-API-CI_CD
           git fetch origin
           git checkout --detach "$1"
           npm ci
